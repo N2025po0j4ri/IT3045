@@ -1,0 +1,15 @@
+C:\Users\User\Desktop\UC\Summer 2025\IT 3045C Contemporary Programming\assignments\LunchOrder\LunchOrder\LunchOrder\bin\Debug\netcoreapp3.1\LunchOrder.exe
+C:\Users\User\Desktop\UC\Summer 2025\IT 3045C Contemporary Programming\assignments\LunchOrder\LunchOrder\LunchOrder\bin\Debug\netcoreapp3.1\LunchOrder.deps.json
+C:\Users\User\Desktop\UC\Summer 2025\IT 3045C Contemporary Programming\assignments\LunchOrder\LunchOrder\LunchOrder\bin\Debug\netcoreapp3.1\LunchOrder.runtimeconfig.json
+C:\Users\User\Desktop\UC\Summer 2025\IT 3045C Contemporary Programming\assignments\LunchOrder\LunchOrder\LunchOrder\bin\Debug\netcoreapp3.1\LunchOrder.runtimeconfig.dev.json
+C:\Users\User\Desktop\UC\Summer 2025\IT 3045C Contemporary Programming\assignments\LunchOrder\LunchOrder\LunchOrder\bin\Debug\netcoreapp3.1\LunchOrder.dll
+C:\Users\User\Desktop\UC\Summer 2025\IT 3045C Contemporary Programming\assignments\LunchOrder\LunchOrder\LunchOrder\bin\Debug\netcoreapp3.1\LunchOrder.pdb
+C:\Users\User\Desktop\UC\Summer 2025\IT 3045C Contemporary Programming\assignments\LunchOrder\LunchOrder\LunchOrder\obj\Debug\netcoreapp3.1\LunchOrder.Form1.resources
+C:\Users\User\Desktop\UC\Summer 2025\IT 3045C Contemporary Programming\assignments\LunchOrder\LunchOrder\LunchOrder\obj\Debug\netcoreapp3.1\LunchOrder.csproj.GenerateResource.cache
+C:\Users\User\Desktop\UC\Summer 2025\IT 3045C Contemporary Programming\assignments\LunchOrder\LunchOrder\LunchOrder\obj\Debug\netcoreapp3.1\LunchOrder.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\UC\Summer 2025\IT 3045C Contemporary Programming\assignments\LunchOrder\LunchOrder\LunchOrder\obj\Debug\netcoreapp3.1\LunchOrder.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\UC\Summer 2025\IT 3045C Contemporary Programming\assignments\LunchOrder\LunchOrder\LunchOrder\obj\Debug\netcoreapp3.1\LunchOrder.AssemblyInfo.cs
+C:\Users\User\Desktop\UC\Summer 2025\IT 3045C Contemporary Programming\assignments\LunchOrder\LunchOrder\LunchOrder\obj\Debug\netcoreapp3.1\LunchOrder.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\UC\Summer 2025\IT 3045C Contemporary Programming\assignments\LunchOrder\LunchOrder\LunchOrder\obj\Debug\netcoreapp3.1\LunchOrder.dll
+C:\Users\User\Desktop\UC\Summer 2025\IT 3045C Contemporary Programming\assignments\LunchOrder\LunchOrder\LunchOrder\obj\Debug\netcoreapp3.1\LunchOrder.pdb
+C:\Users\User\Desktop\UC\Summer 2025\IT 3045C Contemporary Programming\assignments\LunchOrder\LunchOrder\LunchOrder\obj\Debug\netcoreapp3.1\LunchOrder.genruntimeconfig.cache
